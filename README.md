@@ -22,8 +22,8 @@ Current providers:
 
 The generated catalog appears below.
 
-- Total groups: 293
-- Total members: 1167
+- Total groups: 294
+- Total members: 1172
 
 ## <img src="https://members-avatar.jacob.com.hk/team/icon.jpeg" alt="&TEAM" loading="lazy" width="60"> &TEAM
 
@@ -1376,6 +1376,15 @@ The generated catalog appears below.
 | Member | Avatar | Path |
 | --- | --- | --- |
 | MUN KA YOUNG | <img src="https://members-avatar.jacob.com.hk/mun-ka-young/mun-ka-young.jpeg" alt="MUN KA YOUNG" loading="lazy" width="100"> | `mun-ka-young/mun-ka-young.jpeg` |
+## <img src="https://members-avatar.jacob.com.hk/mw-meu/icon.jpeg" alt="MW:MEU" loading="lazy" width="60"> MW:MEU
+
+| Member | Avatar | Path |
+| --- | --- | --- |
+| CHOEUN | <img src="https://members-avatar.jacob.com.hk/mw-meu/choeun.jpeg" alt="CHOEUN" loading="lazy" width="100"> | `mw-meu/choeun.jpeg` |
+| IVI | <img src="https://members-avatar.jacob.com.hk/mw-meu/ivi.jpeg" alt="IVI" loading="lazy" width="100"> | `mw-meu/ivi.jpeg` |
+| KANA | <img src="https://members-avatar.jacob.com.hk/mw-meu/kana.jpeg" alt="KANA" loading="lazy" width="100"> | `mw-meu/kana.jpeg` |
+| SUA | <img src="https://members-avatar.jacob.com.hk/mw-meu/sua.jpeg" alt="SUA" loading="lazy" width="100"> | `mw-meu/sua.jpeg` |
+| Z-HAN | <img src="https://members-avatar.jacob.com.hk/mw-meu/z-han.jpeg" alt="Z-HAN" loading="lazy" width="100"> | `mw-meu/z-han.jpeg` |
 ## <img src="https://members-avatar.jacob.com.hk/n-ssign/icon.jpeg" alt="n.SSign" loading="lazy" width="60"> n.SSign
 
 | Member | Avatar | Path |
