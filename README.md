@@ -22,8 +22,8 @@ Current providers:
 
 The generated catalog appears below.
 
-- Total groups: 294
-- Total members: 1172
+- Total groups: 295
+- Total members: 1176
 
 ## <img src="https://members-avatar.jacob.com.hk/team/icon.jpeg" alt="&TEAM" loading="lazy" width="60"> &TEAM
 
@@ -1512,6 +1512,14 @@ The generated catalog appears below.
 | 민현 | <img src="https://members-avatar.jacob.com.hk/nuest/민현.jpeg" alt="민현" loading="lazy" width="100"> | `nuest/민현.jpeg` |
 | 백호 | <img src="https://members-avatar.jacob.com.hk/nuest/백호.jpeg" alt="백호" loading="lazy" width="100"> | `nuest/백호.jpeg` |
 | 아론 | <img src="https://members-avatar.jacob.com.hk/nuest/아론.jpeg" alt="아론" loading="lazy" width="100"> | `nuest/아론.jpeg` |
+## <img src="https://members-avatar.jacob.com.hk/oftheblue/icon.jpeg" alt="oftheblue" loading="lazy" width="60"> oftheblue
+
+| Member | Avatar | Path |
+| --- | --- | --- |
+| CHAMINJOON | <img src="https://members-avatar.jacob.com.hk/oftheblue/chaminjoon.jpeg" alt="CHAMINJOON" loading="lazy" width="100"> | `oftheblue/chaminjoon.jpeg` |
+| JAYDEN | <img src="https://members-avatar.jacob.com.hk/oftheblue/jayden.jpeg" alt="JAYDEN" loading="lazy" width="100"> | `oftheblue/jayden.jpeg` |
+| KANGIAN | <img src="https://members-avatar.jacob.com.hk/oftheblue/kangian.jpeg" alt="KANGIAN" loading="lazy" width="100"> | `oftheblue/kangian.jpeg` |
+| SHANE | <img src="https://members-avatar.jacob.com.hk/oftheblue/shane.jpeg" alt="SHANE" loading="lazy" width="100"> | `oftheblue/shane.jpeg` |
 ## <img src="https://members-avatar.jacob.com.hk/oh-my-girl/icon.jpeg" alt="OH MY GIRL" loading="lazy" width="60"> OH MY GIRL
 
 | Member | Avatar | Path |
