@@ -22,8 +22,8 @@ Current providers:
 
 The generated catalog appears below.
 
-- Total groups: 295
-- Total members: 1176
+- Total groups: 296
+- Total members: 1177
 
 ## <img src="https://members-avatar.jacob.com.hk/team/icon.jpeg" alt="&TEAM" loading="lazy" width="60"> &TEAM
 
@@ -1725,6 +1725,11 @@ The generated catalog appears below.
 | SOHEE | <img src="https://members-avatar.jacob.com.hk/riize/sohee.jpeg" alt="SOHEE" loading="lazy" width="100"> | `riize/sohee.jpeg` |
 | SUNGCHAN | <img src="https://members-avatar.jacob.com.hk/riize/sungchan.jpeg" alt="SUNGCHAN" loading="lazy" width="100"> | `riize/sungchan.jpeg` |
 | WONBIN | <img src="https://members-avatar.jacob.com.hk/riize/wonbin.jpeg" alt="WONBIN" loading="lazy" width="100"> | `riize/wonbin.jpeg` |
+## <img src="https://members-avatar.jacob.com.hk/riva/icon.jpeg" alt="RIVA" loading="lazy" width="60"> RIVA
+
+| Member | Avatar | Path |
+| --- | --- | --- |
+| RIVA | <img src="https://members-avatar.jacob.com.hk/riva/riva.jpeg" alt="RIVA" loading="lazy" width="100"> | `riva/riva.jpeg` |
 ## <img src="https://members-avatar.jacob.com.hk/ro-woon/icon.jpeg" alt="RO WOON" loading="lazy" width="60"> RO WOON
 
 | Member | Avatar | Path |
