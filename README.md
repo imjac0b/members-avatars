@@ -23,7 +23,7 @@ Current providers:
 The generated catalog appears below.
 
 - Total groups: 296
-- Total members: 1177
+- Total members: 1182
 
 ## <img src="https://members-avatar.jacob.com.hk/team/icon.jpeg" alt="&TEAM" loading="lazy" width="60"> &TEAM
 
@@ -165,9 +165,11 @@ The generated catalog appears below.
 | Kubo Hinano | <img src="https://members-avatar.jacob.com.hk/akb48/kubo-hinano.jpeg" alt="Kubo Hinano" loading="lazy" width="100"> | `akb48/kubo-hinano.jpeg` |
 | Kudo Kasumi | <img src="https://members-avatar.jacob.com.hk/akb48/kudo-kasumi.jpeg" alt="Kudo Kasumi" loading="lazy" width="100"> | `akb48/kudo-kasumi.jpeg` |
 | Kurosu Haruka | <img src="https://members-avatar.jacob.com.hk/akb48/kurosu-haruka.jpeg" alt="Kurosu Haruka" loading="lazy" width="100"> | `akb48/kurosu-haruka.jpeg` |
+| Makito Ema | <img src="https://members-avatar.jacob.com.hk/akb48/makito-ema.jpeg" alt="Makito Ema" loading="lazy" width="100"> | `akb48/makito-ema.jpeg` |
 | Masai Mayuu | <img src="https://members-avatar.jacob.com.hk/akb48/masai-mayuu.jpeg" alt="Masai Mayuu" loading="lazy" width="100"> | `akb48/masai-mayuu.jpeg` |
 | Mizuki Yamauchi | <img src="https://members-avatar.jacob.com.hk/akb48/mizuki-yamauchi.jpeg" alt="Mizuki Yamauchi" loading="lazy" width="100"> | `akb48/mizuki-yamauchi.jpeg` |
 | Mizushima Miyuu | <img src="https://members-avatar.jacob.com.hk/akb48/mizushima-miyuu.jpeg" alt="Mizushima Miyuu" loading="lazy" width="100"> | `akb48/mizushima-miyuu.jpeg` |
+| Morikawa Yu | <img src="https://members-avatar.jacob.com.hk/akb48/morikawa-yu.jpeg" alt="Morikawa Yu" loading="lazy" width="100"> | `akb48/morikawa-yu.jpeg` |
 | Nagatomo Ayami | <img src="https://members-avatar.jacob.com.hk/akb48/nagatomo-ayami.jpeg" alt="Nagatomo Ayami" loading="lazy" width="100"> | `akb48/nagatomo-ayami.jpeg` |
 | Narita Kohina | <img src="https://members-avatar.jacob.com.hk/akb48/narita-kohina.jpeg" alt="Narita Kohina" loading="lazy" width="100"> | `akb48/narita-kohina.jpeg` |
 | Narumi Kuranoo | <img src="https://members-avatar.jacob.com.hk/akb48/narumi-kuranoo.jpeg" alt="Narumi Kuranoo" loading="lazy" width="100"> | `akb48/narumi-kuranoo.jpeg` |
@@ -184,7 +186,10 @@ The generated catalog appears below.
 | Shiratori Sari | <img src="https://members-avatar.jacob.com.hk/akb48/shiratori-sari.jpeg" alt="Shiratori Sari" loading="lazy" width="100"> | `akb48/shiratori-sari.jpeg` |
 | Shitao Miu | <img src="https://members-avatar.jacob.com.hk/akb48/shitao-miu.jpeg" alt="Shitao Miu" loading="lazy" width="100"> | `akb48/shitao-miu.jpeg` |
 | Sora Yamazaki | <img src="https://members-avatar.jacob.com.hk/akb48/sora-yamazaki.jpeg" alt="Sora Yamazaki" loading="lazy" width="100"> | `akb48/sora-yamazaki.jpeg` |
+| Takahashi Mao | <img src="https://members-avatar.jacob.com.hk/akb48/takahashi-mao.jpeg" alt="Takahashi Mao" loading="lazy" width="100"> | `akb48/takahashi-mao.jpeg` |
+| Tanaka Sayuri | <img src="https://members-avatar.jacob.com.hk/akb48/tanaka-sayuri.jpeg" alt="Tanaka Sayuri" loading="lazy" width="100"> | `akb48/tanaka-sayuri.jpeg` |
 | Tokunaga Remi | <img src="https://members-avatar.jacob.com.hk/akb48/tokunaga-remi.jpeg" alt="Tokunaga Remi" loading="lazy" width="100"> | `akb48/tokunaga-remi.jpeg` |
+| Watanabe Kiko | <img src="https://members-avatar.jacob.com.hk/akb48/watanabe-kiko.jpeg" alt="Watanabe Kiko" loading="lazy" width="100"> | `akb48/watanabe-kiko.jpeg` |
 | Yagi Azuki | <img src="https://members-avatar.jacob.com.hk/akb48/yagi-azuki.jpeg" alt="Yagi Azuki" loading="lazy" width="100"> | `akb48/yagi-azuki.jpeg` |
 | Yamaguchi Yui | <img src="https://members-avatar.jacob.com.hk/akb48/yamaguchi-yui.jpeg" alt="Yamaguchi Yui" loading="lazy" width="100"> | `akb48/yamaguchi-yui.jpeg` |
 | Yamane Suzuha | <img src="https://members-avatar.jacob.com.hk/akb48/yamane-suzuha.jpeg" alt="Yamane Suzuha" loading="lazy" width="100"> | `akb48/yamane-suzuha.jpeg` |
