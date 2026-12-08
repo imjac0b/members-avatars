@@ -22,8 +22,8 @@ Current providers:
 
 The generated catalog appears below.
 
-- Total groups: 296
-- Total members: 1182
+- Total groups: 297
+- Total members: 1183
 
 ## <img src="https://members-avatar.jacob.com.hk/team/icon.jpeg" alt="&TEAM" loading="lazy" width="60"> &TEAM
 
@@ -1720,6 +1720,11 @@ The generated catalog appears below.
 | SEULGI | <img src="https://members-avatar.jacob.com.hk/red-velvet/seulgi.jpeg" alt="SEULGI" loading="lazy" width="100"> | `red-velvet/seulgi.jpeg` |
 | WENDY | <img src="https://members-avatar.jacob.com.hk/red-velvet/wendy.jpeg" alt="WENDY" loading="lazy" width="100"> | `red-velvet/wendy.jpeg` |
 | YERI | <img src="https://members-avatar.jacob.com.hk/red-velvet/yeri.jpeg" alt="YERI" loading="lazy" width="100"> | `red-velvet/yeri.jpeg` |
+## <img src="https://members-avatar.jacob.com.hk/rhea-raj/icon.jpeg" alt="RHEA RAJ" loading="lazy" width="60"> RHEA RAJ
+
+| Member | Avatar | Path |
+| --- | --- | --- |
+| RHEA RAJ | <img src="https://members-avatar.jacob.com.hk/rhea-raj/rhea-raj.jpeg" alt="RHEA RAJ" loading="lazy" width="100"> | `rhea-raj/rhea-raj.jpeg` |
 ## <img src="https://members-avatar.jacob.com.hk/riize/icon.jpeg" alt="RIIZE" loading="lazy" width="60"> RIIZE
 
 | Member | Avatar | Path |
