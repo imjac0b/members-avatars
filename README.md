@@ -22,8 +22,8 @@ Current providers:
 
 The generated catalog appears below.
 
-- Total groups: 297
-- Total members: 1183
+- Total groups: 298
+- Total members: 1185
 
 ## <img src="https://members-avatar.jacob.com.hk/team/icon.jpeg" alt="&TEAM" loading="lazy" width="60"> &TEAM
 
@@ -1706,6 +1706,12 @@ The generated catalog appears below.
 | Hina | <img src="https://members-avatar.jacob.com.hk/qwer/hina.jpeg" alt="Hina" loading="lazy" width="100"> | `qwer/hina.jpeg` |
 | Magenta | <img src="https://members-avatar.jacob.com.hk/qwer/magenta.jpeg" alt="Magenta" loading="lazy" width="100"> | `qwer/magenta.jpeg` |
 | Siyeon | <img src="https://members-avatar.jacob.com.hk/qwer/siyeon.jpeg" alt="Siyeon" loading="lazy" width="100"> | `qwer/siyeon.jpeg` |
+## <img src="https://members-avatar.jacob.com.hk/ranj-x-clifr/icon.jpeg" alt="RANJ x Clifr" loading="lazy" width="60"> RANJ x Clifr
+
+| Member | Avatar | Path |
+| --- | --- | --- |
+| Clifr | <img src="https://members-avatar.jacob.com.hk/ranj-x-clifr/clifr.jpeg" alt="Clifr" loading="lazy" width="100"> | `ranj-x-clifr/clifr.jpeg` |
+| RANJ | <img src="https://members-avatar.jacob.com.hk/ranj-x-clifr/ranj.jpeg" alt="RANJ" loading="lazy" width="100"> | `ranj-x-clifr/ranj.jpeg` |
 ## <img src="https://members-avatar.jacob.com.hk/ravi/icon.jpeg" alt="RAVI" loading="lazy" width="60"> RAVI
 
 | Member | Avatar | Path |
