@@ -22,8 +22,8 @@ Current providers:
 
 The generated catalog appears below.
 
-- Total groups: 298
-- Total members: 1185
+- Total groups: 299
+- Total members: 1186
 
 ## <img src="https://members-avatar.jacob.com.hk/team/icon.jpeg" alt="&TEAM" loading="lazy" width="60"> &TEAM
 
@@ -1773,6 +1773,11 @@ The generated catalog appears below.
 | EMILY | <img src="https://members-avatar.jacob.com.hk/saint-satine/emily.jpeg" alt="EMILY" loading="lazy" width="100"> | `saint-satine/emily.jpeg` |
 | SAKURA | <img src="https://members-avatar.jacob.com.hk/saint-satine/sakura.jpeg" alt="SAKURA" loading="lazy" width="100"> | `saint-satine/sakura.jpeg` |
 | SAMARA | <img src="https://members-avatar.jacob.com.hk/saint-satine/samara.jpeg" alt="SAMARA" loading="lazy" width="100"> | `saint-satine/samara.jpeg` |
+## <img src="https://members-avatar.jacob.com.hk/sam-tompkins/icon.jpeg" alt="Sam Tompkins" loading="lazy" width="60"> Sam Tompkins
+
+| Member | Avatar | Path |
+| --- | --- | --- |
+| Sam Tompkins | <img src="https://members-avatar.jacob.com.hk/sam-tompkins/sam-tompkins.jpeg" alt="Sam Tompkins" loading="lazy" width="100"> | `sam-tompkins/sam-tompkins.jpeg` |
 ## <img src="https://members-avatar.jacob.com.hk/santos-bravos/icon.jpeg" alt="SANTOS BRAVOS" loading="lazy" width="60"> SANTOS BRAVOS
 
 | Member | Avatar | Path |
