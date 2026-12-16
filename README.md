@@ -22,8 +22,8 @@ Current providers:
 
 The generated catalog appears below.
 
-- Total groups: 300
-- Total members: 1187
+- Total groups: 299
+- Total members: 1186
 
 ## <img src="https://members-avatar.jacob.com.hk/team/icon.jpeg" alt="&TEAM" loading="lazy" width="60"> &TEAM
 
@@ -1366,11 +1366,6 @@ The generated catalog appears below.
 | Member | Avatar | Path |
 | --- | --- | --- |
 | MJ | <img src="https://members-avatar.jacob.com.hk/mj/mj.jpeg" alt="MJ" loading="lazy" width="100"> | `mj/mj.jpeg` |
-## <img src="https://members-avatar.jacob.com.hk/moim-by-1thek/icon.jpeg" alt="MOIM by 1theK" loading="lazy" width="60"> MOIM by 1theK
-
-| Member | Avatar | Path |
-| --- | --- | --- |
-| MOIM by 1theK | <img src="https://members-avatar.jacob.com.hk/moim-by-1thek/moim-by-1thek.jpeg" alt="MOIM by 1theK" loading="lazy" width="100"> | `moim-by-1thek/moim-by-1thek.jpeg` |
 ## <img src="https://members-avatar.jacob.com.hk/monsta-x/icon.jpeg" alt="MONSTA X" loading="lazy" width="60"> MONSTA X
 
 | Member | Avatar | Path |
