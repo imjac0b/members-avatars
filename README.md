@@ -22,8 +22,8 @@ Current providers:
 
 The generated catalog appears below.
 
-- Total groups: 299
-- Total members: 1186
+- Total groups: 302
+- Total members: 1189
 
 ## <img src="https://members-avatar.jacob.com.hk/team/icon.jpeg" alt="&TEAM" loading="lazy" width="60"> &TEAM
 
@@ -1162,6 +1162,11 @@ The generated catalog appears below.
 | Member | Avatar | Path |
 | --- | --- | --- |
 | KIM WOOJIN | <img src="https://members-avatar.jacob.com.hk/kim-woojin/kim-woojin.jpeg" alt="KIM WOOJIN" loading="lazy" width="100"> | `kim-woojin/kim-woojin.jpeg` |
+## <img src="https://members-avatar.jacob.com.hk/king/icon.jpeg" alt="KING" loading="lazy" width="60"> KING
+
+| Member | Avatar | Path |
+| --- | --- | --- |
+| KING | <img src="https://members-avatar.jacob.com.hk/king/king.jpeg" alt="KING" loading="lazy" width="100"> | `king/king.jpeg` |
 ## <img src="https://members-avatar.jacob.com.hk/kino/icon.jpeg" alt="KINO" loading="lazy" width="60"> KINO
 
 | Member | Avatar | Path |
@@ -1212,6 +1217,11 @@ The generated catalog appears below.
 | Member | Avatar | Path |
 | --- | --- | --- |
 | LEE CHAE MIN | <img src="https://members-avatar.jacob.com.hk/lee-chae-min/lee-chae-min.jpeg" alt="LEE CHAE MIN" loading="lazy" width="100"> | `lee-chae-min/lee-chae-min.jpeg` |
+## <img src="https://members-avatar.jacob.com.hk/lee-chaeyeon/icon.jpeg" alt="LEE CHAEYEON" loading="lazy" width="60"> LEE CHAEYEON
+
+| Member | Avatar | Path |
+| --- | --- | --- |
+| LEE CHAEYEON | <img src="https://members-avatar.jacob.com.hk/lee-chaeyeon/lee-chaeyeon.jpeg" alt="LEE CHAEYEON" loading="lazy" width="100"> | `lee-chaeyeon/lee-chaeyeon.jpeg` |
 ## <img src="https://members-avatar.jacob.com.hk/lee-jin-hyuk/icon.jpeg" alt="LEE JIN HYUK" loading="lazy" width="60"> LEE JIN HYUK
 
 | Member | Avatar | Path |
@@ -1366,6 +1376,11 @@ The generated catalog appears below.
 | Member | Avatar | Path |
 | --- | --- | --- |
 | MJ | <img src="https://members-avatar.jacob.com.hk/mj/mj.jpeg" alt="MJ" loading="lazy" width="100"> | `mj/mj.jpeg` |
+## <img src="https://members-avatar.jacob.com.hk/moim-by-1thek/icon.jpeg" alt="MOIM by 1theK" loading="lazy" width="60"> MOIM by 1theK
+
+| Member | Avatar | Path |
+| --- | --- | --- |
+| MOIM by 1theK | <img src="https://members-avatar.jacob.com.hk/moim-by-1thek/moim-by-1thek.jpeg" alt="MOIM by 1theK" loading="lazy" width="100"> | `moim-by-1thek/moim-by-1thek.jpeg` |
 ## <img src="https://members-avatar.jacob.com.hk/monsta-x/icon.jpeg" alt="MONSTA X" loading="lazy" width="60"> MONSTA X
 
 | Member | Avatar | Path |
